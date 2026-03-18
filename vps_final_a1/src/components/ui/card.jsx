@@ -1,0 +1,1 @@
+export function Card({children}){return <div className="panel">{children}</div>} export function CardContent({children}){return <div>{children}</div>}
